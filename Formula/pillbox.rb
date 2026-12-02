@@ -1,8 +1,8 @@
 class Pillbox < Formula
   desc "Show local coding agent activity in the macOS menu bar"
   homepage "https://github.com/eliophan/pillbox"
-  url "https://github.com/eliophan/pillbox/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "93804b318796ad6c3ffa6833be3bc6e666e2904f412a50f037b8e0d2f3094315"
+  url "https://github.com/eliophan/pillbox/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "2700e6bf7a42a25431bfc5d561e86cfa7abcc54eae8c9f811e14edc6a9f3a042"
   license "MIT"
 
   depends_on macos: :sequoia
